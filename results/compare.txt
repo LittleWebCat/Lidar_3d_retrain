@@ -1,0 +1,26 @@
+
+                                     P-stock             P-tuned         P-finetuned          P-ft-blend             V-tuned                LION
+network ms (mean)                       36.7                43.0              1411.9              1033.9               112.9               153.8
+boxes/frame @0.3                       28.42               34.23               28.19               28.41               30.62               15.91
+boxes/frame @0.5                       11.99               14.19               18.87               17.36               15.88                9.77
+consistency @0.5 all                   0.934               0.954               0.974               0.978               0.951               0.992
+confirmed by P-stock                       -               0.868               0.573               0.681               0.713               0.856
+confirmed by P-tuned                   0.954                   -               0.712               0.843               0.822               0.898
+confirmed by P-finetuned               0.745               0.747                   -               0.955               0.757               0.952
+confirmed by P-ft-blend                0.851               0.873               0.954                   -               0.826               0.967
+confirmed by V-tuned                   0.825               0.827               0.749               0.831                   -                0.93
+confirmed by LION                      0.742               0.697               0.635               0.703               0.718                   -
+
+per class @0.5: count | temporal consistency
+car                             7594 | 0.970        8890 | 0.978       16538 | 0.987       14391 | 0.987       10546 | 0.979        9310 | 0.994
+truck                           1931 | 0.955        2647 | 0.970        1880 | 0.964        2465 | 0.968        2561 | 0.955         891 | 0.993
+construction_vehicle             354 | 0.768         407 | 0.840          39 | 0.769          31 | 0.839         218 | 0.729          14 | 0.857
+bus                               40 | 0.675          85 | 0.718           0 |     -           0 |     -          20 | 0.600           0 |     -
+trailer                          235 | 0.830         346 | 0.913           0 |     -           1 | 1.000         113 | 0.726           0 |     -
+barrier                         1925 | 0.959        2046 | 0.968        1913 | 0.983        2050 | 0.985        2509 | 0.987        1142 | 1.000
+motorcycle                       624 | 0.761         717 | 0.806          47 | 0.766         234 | 0.855        1008 | 0.769          58 | 0.931
+bicycle                          504 | 0.825         464 | 0.871          34 | 0.971          97 | 0.897         545 | 0.791         131 | 0.969
+pedestrian                      1850 | 0.931        2519 | 0.947        3727 | 0.947        3209 | 0.963        2656 | 0.951        1202 | 0.986
+traffic_cone                     707 | 0.807         540 | 0.878         635 | 0.850         348 | 0.879         710 | 0.889          93 | 0.935
+
+wrote /home/adas/Desktop/ImageNetTraining/lidar_det_test/out/ft/cv/compare_P-stock_P-tuned_P-finetuned_P-ft-blend_V-tuned_LION.json
